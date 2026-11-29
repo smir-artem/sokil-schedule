@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "timezone": "Europe/Kyiv",
-  "generated_at": "2026-11-29T23:22:00+02:00",
-  "stale_after": "2026-11-30T05:22:00+02:00",
-  "expires_at": "2026-12-01T11:22:00+02:00",
-  "sessions_from": "2026-11-29",
-  "sessions_to": "2026-12-12",
+  "generated_at": "2026-11-30T00:24:00+02:00",
+  "stale_after": "2026-11-30T06:24:00+02:00",
+  "expires_at": "2026-12-01T12:24:00+02:00",
+  "sessions_from": "2026-11-30",
+  "sessions_to": "2026-12-13",
   "groups": [
     {
       "id": "2011-2012",
