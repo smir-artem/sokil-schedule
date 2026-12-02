@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "timezone": "Europe/Kyiv",
-  "generated_at": "2026-12-02T23:19:00+02:00",
-  "stale_after": "2026-12-03T05:19:00+02:00",
-  "expires_at": "2026-12-04T11:19:00+02:00",
-  "sessions_from": "2026-12-02",
-  "sessions_to": "2026-12-15",
+  "generated_at": "2026-12-03T00:21:00+02:00",
+  "stale_after": "2026-12-03T06:21:00+02:00",
+  "expires_at": "2026-12-04T12:21:00+02:00",
+  "sessions_from": "2026-12-03",
+  "sessions_to": "2026-12-16",
   "groups": [
     {
       "id": "2011-2012",
@@ -384,76 +384,6 @@
     }
   ],
   "sessions": [
-    {
-      "id": "61373af9",
-      "group_id": "2016-2017",
-      "date": "2026-12-02",
-      "start": "2026-12-02T15:00:00+02:00",
-      "end": "2026-12-02T16:20:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [
-        "2016-2017-2"
-      ],
-      "status": "scheduled"
-    },
-    {
-      "id": "c2458817",
-      "group_id": "2016-2017-2",
-      "date": "2026-12-02",
-      "start": "2026-12-02T15:00:00+02:00",
-      "end": "2026-12-02T16:20:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [
-        "2016-2017"
-      ],
-      "status": "scheduled"
-    },
-    {
-      "id": "06e847c2",
-      "group_id": "2014-2015-2",
-      "date": "2026-12-02",
-      "start": "2026-12-02T16:20:00+02:00",
-      "end": "2026-12-02T17:20:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [],
-      "status": "scheduled"
-    },
-    {
-      "id": "459b894f",
-      "group_id": "2014-2015",
-      "date": "2026-12-02",
-      "start": "2026-12-02T17:20:00+02:00",
-      "end": "2026-12-02T19:00:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [],
-      "status": "scheduled"
-    },
-    {
-      "id": "94720868",
-      "group_id": "2012-2013",
-      "date": "2026-12-02",
-      "start": "2026-12-02T19:00:00+02:00",
-      "end": "2026-12-02T20:30:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [],
-      "status": "scheduled"
-    },
-    {
-      "id": "4f0b9722",
-      "group_id": "2011-2012",
-      "date": "2026-12-02",
-      "start": "2026-12-02T20:30:00+02:00",
-      "end": "2026-12-02T22:00:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [],
-      "status": "scheduled"
-    },
     {
       "id": "34005bbd",
       "group_id": "2018",
@@ -931,6 +861,76 @@
       "date": "2026-12-15",
       "start": "2026-12-15T18:00:00+02:00",
       "end": "2026-12-15T19:00:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "3dccedae",
+      "group_id": "2016-2017",
+      "date": "2026-12-16",
+      "start": "2026-12-16T15:00:00+02:00",
+      "end": "2026-12-16T16:20:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [
+        "2016-2017-2"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "5aa01ef0",
+      "group_id": "2016-2017-2",
+      "date": "2026-12-16",
+      "start": "2026-12-16T15:00:00+02:00",
+      "end": "2026-12-16T16:20:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [
+        "2016-2017"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "625879cc",
+      "group_id": "2014-2015-2",
+      "date": "2026-12-16",
+      "start": "2026-12-16T16:20:00+02:00",
+      "end": "2026-12-16T17:20:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "4206fbd9",
+      "group_id": "2014-2015",
+      "date": "2026-12-16",
+      "start": "2026-12-16T17:20:00+02:00",
+      "end": "2026-12-16T19:00:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "c9707410",
+      "group_id": "2012-2013",
+      "date": "2026-12-16",
+      "start": "2026-12-16T19:00:00+02:00",
+      "end": "2026-12-16T20:30:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "e113cc25",
+      "group_id": "2011-2012",
+      "date": "2026-12-16",
+      "start": "2026-12-16T20:30:00+02:00",
+      "end": "2026-12-16T22:00:00+02:00",
       "location": "manege",
       "location_label": "Манеж",
       "shared_with": [],
