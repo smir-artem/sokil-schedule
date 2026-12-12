@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "timezone": "Europe/Kyiv",
-  "generated_at": "2026-12-12T23:30:00+02:00",
-  "stale_after": "2026-12-13T05:30:00+02:00",
-  "expires_at": "2026-12-14T11:30:00+02:00",
-  "sessions_from": "2026-12-12",
-  "sessions_to": "2026-12-25",
+  "generated_at": "2026-12-13T00:01:00+02:00",
+  "stale_after": "2026-12-13T06:01:00+02:00",
+  "expires_at": "2026-12-14T12:01:00+02:00",
+  "sessions_from": "2026-12-13",
+  "sessions_to": "2026-12-26",
   "groups": [
     {
       "id": "2011-2012",
@@ -294,15 +294,6 @@
           "time_known": true,
           "location": "manege",
           "shared_with": []
-        },
-        {
-          "weekday": 6,
-          "start": null,
-          "end": null,
-          "time_known": false,
-          "location": null,
-          "shared_with": [],
-          "weekend_choice": true
         }
       ],
       "vacation": {
@@ -339,15 +330,6 @@
           "time_known": true,
           "location": "manege",
           "shared_with": []
-        },
-        {
-          "weekday": 6,
-          "start": null,
-          "end": null,
-          "time_known": false,
-          "location": null,
-          "shared_with": [],
-          "weekend_choice": true
         }
       ],
       "vacation": {
