@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "timezone": "Europe/Kyiv",
-  "generated_at": "2026-12-17T23:43:00+02:00",
-  "stale_after": "2026-12-18T05:43:00+02:00",
-  "expires_at": "2026-12-19T11:43:00+02:00",
-  "sessions_from": "2026-12-17",
-  "sessions_to": "2026-12-30",
+  "generated_at": "2026-12-18T00:14:00+02:00",
+  "stale_after": "2026-12-18T06:14:00+02:00",
+  "expires_at": "2026-12-19T12:14:00+02:00",
+  "sessions_from": "2026-12-18",
+  "sessions_to": "2026-12-31",
   "groups": [
     {
       "id": "2011-2012",
@@ -393,39 +393,6 @@
     }
   ],
   "sessions": [
-    {
-      "id": "c395d2d4",
-      "group_id": "2018",
-      "date": "2026-12-17",
-      "start": "2026-12-17T15:00:00+02:00",
-      "end": "2026-12-17T16:30:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [],
-      "status": "scheduled"
-    },
-    {
-      "id": "6ea13482",
-      "group_id": "2019",
-      "date": "2026-12-17",
-      "start": "2026-12-17T16:30:00+02:00",
-      "end": "2026-12-17T18:00:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [],
-      "status": "scheduled"
-    },
-    {
-      "id": "4e0cf162",
-      "group_id": "2020-plus",
-      "date": "2026-12-17",
-      "start": "2026-12-17T18:00:00+02:00",
-      "end": "2026-12-17T19:00:00+02:00",
-      "location": "manege",
-      "location_label": "Манеж",
-      "shared_with": [],
-      "status": "scheduled"
-    },
     {
       "id": "1afa1c8a",
       "group_id": "2014-2015",
