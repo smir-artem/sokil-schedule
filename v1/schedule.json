@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "timezone": "Europe/Kyiv",
-  "generated_at": "2026-12-25T21:05:00+02:00",
-  "stale_after": "2026-12-26T03:05:00+02:00",
-  "expires_at": "2026-12-27T09:05:00+02:00",
+  "generated_at": "2026-12-25T23:10:00+02:00",
+  "stale_after": "2026-12-26T05:10:00+02:00",
+  "expires_at": "2026-12-27T11:10:00+02:00",
   "sessions_from": "2026-12-25",
   "sessions_to": "2027-01-07",
   "groups": [
