@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "timezone": "Europe/Kyiv",
-  "generated_at": "2026-12-25T23:10:00+02:00",
-  "stale_after": "2026-12-26T05:10:00+02:00",
-  "expires_at": "2026-12-27T11:10:00+02:00",
-  "sessions_from": "2026-12-25",
-  "sessions_to": "2027-01-07",
+  "generated_at": "2026-12-26T00:12:00+02:00",
+  "stale_after": "2026-12-26T06:12:00+02:00",
+  "expires_at": "2026-12-27T12:12:00+02:00",
+  "sessions_from": "2026-12-26",
+  "sessions_to": "2027-01-08",
   "groups": [
     {
       "id": "2011-2012",
@@ -127,10 +127,10 @@
         },
         {
           "weekday": 5,
-          "start": null,
-          "end": null,
-          "time_known": false,
-          "location": null,
+          "start": "17:20",
+          "end": "19:00",
+          "time_known": true,
+          "location": "manege",
           "shared_with": []
         }
       ],
@@ -171,10 +171,10 @@
         },
         {
           "weekday": 5,
-          "start": null,
-          "end": null,
-          "time_known": false,
-          "location": null,
+          "start": "16:20",
+          "end": "17:20",
+          "time_known": true,
+          "location": "manege",
           "shared_with": []
         }
       ],
@@ -219,11 +219,13 @@
         },
         {
           "weekday": 5,
-          "start": null,
-          "end": null,
-          "time_known": false,
-          "location": null,
-          "shared_with": []
+          "start": "15:00",
+          "end": "16:20",
+          "time_known": true,
+          "location": "manege",
+          "shared_with": [
+            "2016-2017-2"
+          ]
         }
       ],
       "vacation": {
@@ -267,11 +269,13 @@
         },
         {
           "weekday": 5,
-          "start": null,
-          "end": null,
-          "time_known": false,
-          "location": null,
-          "shared_with": []
+          "start": "15:00",
+          "end": "16:20",
+          "time_known": true,
+          "location": "manege",
+          "shared_with": [
+            "2016-2017"
+          ]
         }
       ],
       "vacation": {
