@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "timezone": "Europe/Kyiv",
-  "generated_at": "2027-01-01T23:21:00+02:00",
-  "stale_after": "2027-01-02T05:21:00+02:00",
-  "expires_at": "2027-01-03T11:21:00+02:00",
-  "sessions_from": "2027-01-01",
-  "sessions_to": "2027-01-14",
+  "generated_at": "2027-01-02T00:24:00+02:00",
+  "stale_after": "2027-01-02T06:24:00+02:00",
+  "expires_at": "2027-01-03T12:24:00+02:00",
+  "sessions_from": "2027-01-02",
+  "sessions_to": "2027-01-15",
   "groups": [
     {
       "id": "2011-2012",
@@ -39,10 +39,10 @@
         },
         {
           "weekday": 5,
-          "start": "20:30",
-          "end": "22:00",
-          "time_known": true,
-          "location": "manege",
+          "start": null,
+          "end": null,
+          "time_known": false,
+          "location": null,
           "shared_with": []
         }
       ],
@@ -83,10 +83,10 @@
         },
         {
           "weekday": 5,
-          "start": "19:00",
-          "end": "20:30",
-          "time_known": true,
-          "location": "manege",
+          "start": null,
+          "end": null,
+          "time_known": false,
+          "location": null,
           "shared_with": []
         }
       ],
@@ -539,6 +539,54 @@
       "date": "2027-01-14",
       "start": "2027-01-14T18:00:00+02:00",
       "end": "2027-01-14T19:00:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "723dde0d",
+      "group_id": "2016-2017",
+      "date": "2027-01-15",
+      "start": "2027-01-15T15:00:00+02:00",
+      "end": "2027-01-15T16:20:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [
+        "2016-2017-2"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "4df3506a",
+      "group_id": "2016-2017-2",
+      "date": "2027-01-15",
+      "start": "2027-01-15T15:00:00+02:00",
+      "end": "2027-01-15T16:20:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [
+        "2016-2017"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "id": "9940917d",
+      "group_id": "2014-2015-2",
+      "date": "2027-01-15",
+      "start": "2027-01-15T16:20:00+02:00",
+      "end": "2027-01-15T17:20:00+02:00",
+      "location": "manege",
+      "location_label": "Манеж",
+      "shared_with": [],
+      "status": "scheduled"
+    },
+    {
+      "id": "7ddb652f",
+      "group_id": "2014-2015",
+      "date": "2027-01-15",
+      "start": "2027-01-15T17:20:00+02:00",
+      "end": "2027-01-15T19:00:00+02:00",
       "location": "manege",
       "location_label": "Манеж",
       "shared_with": [],
